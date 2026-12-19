@@ -1,0 +1,83 @@
+{
+  "schema": 2,
+  "model": "lognormal_mixture",
+  "replications": 30,
+  "sample_sizes": [
+    100,
+    200,
+    1000
+  ],
+  "master_N": 1000,
+  "K": 3,
+  "seed": 20260911,
+  "threads": 1,
+  "B_pool": 10000,
+  "levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "economics": {
+    "price": 10.0,
+    "purchase": 5.0,
+    "salvage": 1.0
+  },
+  "em": {
+    "covariance_floor": 0.00015625000000000003,
+    "max_iter": 1000,
+    "tol": 1e-08,
+    "base_starts": 10,
+    "bootstrap_starts": 3,
+    "chunk_size": 50
+  },
+  "apub": {
+    "stages": [
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000,
+      5500,
+      6000,
+      6500,
+      7000,
+      7500,
+      8000,
+      8500,
+      9000,
+      9500,
+      10000
+    ],
+    "min_tail": 100,
+    "stable_stages": 2,
+    "x_tolerance": 0.15,
+    "value_tolerance": 1.2,
+    "mc_se_tolerance": 1.7999999999999998
+  },
+  "optimization": {
+    "batch": 128,
+    "steps": 1200,
+    "checkpoint_every": 200,
+    "learning_rate": 0.18,
+    "gap_tolerance": 0.006,
+    "polish": true
+  },
+  "lognormal": {
+    "latent_scale": 0.025,
+    "truth_mean_multiplier": 0.6
+  },
+  "bootstrap_increment": 500,
+  "family": "lognormal",
+  "design": "fixed_submitted_population"
+}

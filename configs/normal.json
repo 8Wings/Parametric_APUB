@@ -1,0 +1,79 @@
+{
+  "schema": 2,
+  "model": "gaussian_mixture",
+  "replications": 30,
+  "sample_sizes": [
+    100,
+    200,
+    1000
+  ],
+  "master_N": 1000,
+  "K": 3,
+  "seed": 20260910,
+  "threads": 1,
+  "B_pool": 10000,
+  "levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "economics": {
+    "price": 10.0,
+    "purchase": 5.0,
+    "salvage": 1.0
+  },
+  "em": {
+    "covariance_floor": 0.25,
+    "max_iter": 1000,
+    "tol": 1e-08,
+    "base_starts": 10,
+    "bootstrap_starts": 3,
+    "chunk_size": 50
+  },
+  "apub": {
+    "stages": [
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000,
+      5500,
+      6000,
+      6500,
+      7000,
+      7500,
+      8000,
+      8500,
+      9000,
+      9500,
+      10000
+    ],
+    "min_tail": 100,
+    "stable_stages": 2,
+    "x_tolerance": 0.25,
+    "value_tolerance": 2.0,
+    "mc_se_tolerance": 3.0
+  },
+  "optimization": {
+    "batch": 128,
+    "steps": 1200,
+    "checkpoint_every": 200,
+    "learning_rate": 0.3,
+    "gap_tolerance": 0.01,
+    "polish": true
+  },
+  "bootstrap_increment": 500,
+  "family": "normal",
+  "design": "fixed_submitted_population"
+}
